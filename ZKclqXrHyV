@@ -1,0 +1,23 @@
+import random
+
+# Generate a random list of 10 numbers between 1 and 100
+random_list = [random.randint(1, 100) for _ in range(10)]
+print(random_list)
+
+# Shuffle the list
+random.shuffle(random_list)
+print(random_list)
+
+# Sort the list in descending order
+random_list.sort(reverse=True)
+print(random_list)
+
+# Get the maximum and minimum numbers from the list
+max_number = max(random_list)
+min_number = min(random_list)
+print("Max number:", max_number)
+print("Min number:", min_number)
+
+# Calculate the average of the list
+average = sum(random_list) / len(random_list)
+print("Average:", average)
